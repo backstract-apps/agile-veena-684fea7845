@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: agile-veena-684fea7845-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: agile-veena-684fea7845
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
